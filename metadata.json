@@ -1,0 +1,8 @@
+{
+  "name": "Thrift Kicks",
+  "description": "Curated monochrome sneaker resale storefront featuring authenticated New Arrivals, Featured Products, and iconic streetwear silhouettes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
